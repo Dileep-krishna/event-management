@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image and Table in Grid</title>
+ 
+  <style>
+    
+    .container {
+      display: grid;
+      grid-template-columns: 1fr 1fr; /* Two equal columns */
+      gap: 20px;
+      align-items: start;
+      padding: 20px;
+      background: linear-gradient(rgb(172, 158, 158),green);
+    }
+
+    .image img {
+      width: 100%;
+      height: auto;
+      /* max-width: 300px; */
+      border-radius: 8px;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 50%;
+    }
+
+    th, td {
+      border: 1px solid #000;
+      padding: 40px;
+      text-align: left;
+      background-color: antiquewhite;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      background-color: #0dff4a;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .btn a {
+      color: white;
+      text-decoration: none;
+    }
+
+    /* Optional: Responsive */
+    @media (max-width: 768px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+    }
+    .table{
+    margin-top: 2%;
+  }
+  .event{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    color: #0dff4a;
+  }
+  </style>
+  
+
+</head>
+<body>
+    <h1 class="event">EVENT DETAILS</h1>
+  <div class="container">
+    <div class="image">
+      <img  src="https://wallpapercave.com/wp/wp2646803.jpg" alt="Event Image">
+    </div>
+
+    <div class="table">
+      <table>
+        <tr>
+          <th>NAME</th>
+          <td>Tech Fest 2025</td>
+        </tr>
+        <tr>
+          <th>Date</th>
+          <td>August 15, 2025</td>
+        </tr>
+        <tr>
+          <th>Maximum guest allowed</th>
+          <td>100</td>
+        </tr>
+        <tr>
+          <th>Status</th>
+          <td>New</td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <button class="btn"><a href="studentlogin.html">Login to join</a></button>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </div>
+  <!-- ----------------------->
+ 
+    <div class="container">
+    <div class="image">
+      <img src="https://i2-prod.belfastlive.co.uk/incoming/article10080979.ece/ALTERNATES/s1200/Culture-Night.jpg" alt="Event Image">
+    </div>
+
+    <div class="table">
+      <table>
+        <tr>
+          <th>NAME</th>
+          <td>Cultural Night</td>
+        </tr>
+        <tr>
+          <th>Date</th>
+          <td>August 16, 2025</td>
+        </tr>
+        <tr>
+          <th>Maximum guest allowed</th>
+          <td>100</td>
+        </tr>
+        <tr>
+          <th>Status</th>
+          <td>New</td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <button class="btn"><a href="#">Login to join</a></button>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </div>
+  -------------
+   <div class="container">
+    <div class="image">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.LilI2FEa6Ut-vETePuODpAHaFj?pid=Api&P=0&h=180" alt="Event Image">
+    </div>
+
+    <div class="table">
+      <table>
+        <tr>
+          <th>NAME</th>
+          <td>Freshers' Party</td>
+        </tr>
+        <tr>
+          <th>Date</th>
+          <td>August 20, 2025</td>
+        </tr>
+        <tr>
+          <th>Maximum guest allowed</th>
+          <td>100</td>
+        </tr>
+        <tr>
+          <th>Status</th>
+          <td>New</td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <button class="btn"><a href="#">Login to join</a></button>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </div>
+  -------------------
+    <div class="container">
+    <div class="image">
+      <img src="https://img.freepik.com/vecteurs-libre/jeunes-plats-lisent-echange-empruntent-livres-bibliotheque_88138-1223.jpg?w=1060&t=st=1668815656~exp=1668816256~hmac=368aa07cfc00e86fbae70cc64b4629d387cf59aa5417fac7fa10437442a11200" alt="Event Image">
+    </div>
+
+    <div class="table">
+      <table>
+        <tr>
+          <th>NAME</th>
+          <td>Freshers' Party</td>
+        </tr>
+        <tr>
+          <th>Date</th>
+          <td>August 20, 2025</td>
+        </tr>
+        <tr>
+          <th>Maximum guest allowed</th>
+          <td>100</td>
+        </tr>
+        <tr>
+          <th>Status</th>
+          <td>New</td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <button class="btn"><a href="#">Login to join</a></button>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </div>
+
+</body>
+</html>
